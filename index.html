@@ -3,70 +3,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Brayan Cid Peña | Portafolio Profesional</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        nightwing: {
-                            950: '#020617', /* Fondo negro profundo */
-                            900: '#0f172a', /* Paneles oscuros */
-                            800: '#1e293b', /* Bordes */
-                            blue: '#3b82f6', /* Azul eléctrico clásico */
-                            cyan: '#06b6d4', /* Brillo secundario */
-                        }
-                    }
-                }
-            }
+    <title>Antillamas</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
         }
-    </script>
+        body {
+            background-color: #0d0d0d;
+            color: #ffffff;
+            font-family: system-ui, -apple-system, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+        h1 {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+            color: #ff6b35;
+            text-shadow: 0 4px 20px rgba(255, 107, 53, 0.35);
+        }
+        .contenedor-foto {
+            max-width: 480px;
+            width: 100%;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85);
+            border: 1px solid #262626;
+        }
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+    </style>
 </head>
-<body class="bg-nightwing-950 text-slate-300 font-sans antialiased selection:bg-nightwing-blue selection:text-white">
+<body>
 
-    <nav class="sticky top-0 z-50 bg-nightwing-950/90 backdrop-blur-md border-b border-nightwing-blue/20 shadow-[0_4px_20px_rgba(59,130,246,0.1)]">
-        <div class="max-w-5xl mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
-            <span class="text-2xl font-black tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-nightwing-blue to-nightwing-cyan">BC.</span>
-            <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm font-semibold tracking-wide text-slate-400">
-                <a href="index.html" class="text-nightwing-blue transition-colors">Perfil Profesional</a>
-                <a href="experiencia.html" class="hover:text-nightwing-blue transition-colors">Experiencia</a>
-                <a href="educacion.html" class="hover:text-nightwing-blue transition-colors">Formación & Herramientas</a>
-            </div>
-        </div>
-    </nav>
+    <h1>Antillamas</h1>
 
-    <section class="max-w-5xl mx-auto px-6 pt-12 md:pt-24 pb-16 min-h-[85vh] flex flex-col justify-center">
-        <p class="text-nightwing-cyan font-mono text-xs md:text-sm tracking-widest uppercase mb-3 text-center md:text-left">Vendedor Técnico Industrial | Comercio Internacional</p>
-        <h1 class="text-4xl sm:text-5xl md:text-7xl font-extrabold text-white tracking-tight mb-6 text-center md:text-left drop-shadow-lg">
-            Brayan Cid Peña.
-        </h1>
-        
-        <div class="bg-nightwing-900/50 border border-nightwing-blue/20 p-6 md:p-10 rounded-xl shadow-lg shadow-nightwing-blue/5 mb-10 backdrop-blur-sm">
-            <h2 class="text-xl md:text-2xl font-bold text-nightwing-blue mb-4">Perfil Profesional</h2>
-            <p class="text-base md:text-lg leading-relaxed text-slate-300">
-                Profesional en Comercio Internacional con sólida experiencia en ventas técnicas B2B y gestión de cuentas estratégicas en la industria chilena. Combino conocimiento técnico de equipos industriales con herramientas analíticas avanzadas (Power BI, SAP, Softland) para generar propuestas de valor diferenciadas. 
-            </p>
-            <p class="text-base md:text-lg leading-relaxed text-slate-300 mt-4">
-                En proceso de formación como Ingeniero Civil Industrial (USS), consolidando un perfil técnico-comercial de alta demanda en el mercado industrial chileno. Orientado a la superación constante, proyectando el dominio del idioma inglés a nivel C1 y apuntando a alcanzar metas ambiciosas de facturación y expansión regional para escalar hacia la alta dirección corporativa.
-            </p>
-        </div>
+    <div class="contenedor-foto">
+        <img src="IMG_20261203_214748.jpg" alt="Antillamas">
+    </div>
 
-        <h3 class="text-sm font-bold text-nightwing-cyan font-mono uppercase tracking-widest mb-6 text-center md:text-left">Competencias Clave</h3>
-        <div class="flex flex-wrap justify-center md:justify-start gap-3">
-            <span class="px-4 py-2 bg-nightwing-900 border border-nightwing-800 rounded-full text-xs font-mono text-slate-200">Ventas Técnicas B2B</span>
-            <span class="px-4 py-2 bg-nightwing-900 border border-nightwing-800 rounded-full text-xs font-mono text-slate-200">Gestión de Cuentas</span>
-            <span class="px-4 py-2 bg-nightwing-900 border border-nightwing-800 rounded-full text-xs font-mono text-slate-200">Planificación & Negociación</span>
-            <span class="px-4 py-2 bg-nightwing-900 border border-nightwing-800 rounded-full text-xs font-mono text-slate-200">Industria Celulosa/Pesca</span>
-            <span class="px-4 py-2 bg-nightwing-900 border border-nightwing-800 rounded-full text-xs font-mono text-slate-200">Gestión de Proyectos</span>
-            <span class="px-4 py-2 bg-nightwing-900 border border-nightwing-800 rounded-full text-xs font-mono text-slate-200">Análisis Estadístico</span>
-            <span class="px-4 py-2 bg-nightwing-900 border border-nightwing-800 rounded-full text-xs font-mono text-slate-200">Planeación Comercial</span>
-        </div>
-
-        <div class="mt-12 flex justify-center md:justify-start gap-4">
-            <a href="experiencia.html" class="bg-nightwing-blue hover:bg-blue-600 text-white px-8 py-3 rounded font-bold transition-all duration-300 shadow-[0_0_15px_rgba(59,130,246,0.4)]">Ver Experiencia Completa</a>
-            <a href="mailto:alejocidp@gmail.com" class="border border-nightwing-blue text-nightwing-blue px-8 py-3 rounded font-bold hover:bg-nightwing-blue/10 transition-all duration-300">Contactar</a>
-        </div>
-    </section>
 </body>
 </html>
